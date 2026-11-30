@@ -3,7 +3,7 @@ layout: default
 title: Economy
 ---
 
-* ## [КАК НАМ ОБУСТРОИТЬ ЭКОНОМИКУ — ретро 1999 год](docs/how-arrange-our-economy.html)
+* ## [КАК НАМ ОБУСТРОИТЬ ЭКОНОМИКУ — ретро - 1999 год](docs/how-arrange-our-economy.html)
 * ### [КАК РАЗРУШИТЬ ЭКОНОМИКУ?](docs/how-to-destroy-an-economy.html)
   *  #### [Тринадцать лет спустя](docs/thirteen-years-later.html)
 * ## [Разделить чистые и грязные деньги](docs/separate-clean-money-from-dirty-money.html)
