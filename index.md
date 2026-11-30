@@ -161,6 +161,68 @@ title: Economy
 * Пока нет записей в экономике.
 {% endif %}
 ***
+### Госзакупки Коррупция
+{% assign has_government-procurement = false %}
+{% assign current_month = "" %}
+{% assign inside_details = false %}
+
+{% for post in site.posts %}
+  {% if post.path contains "_posts/government-procurement/" %}
+    {% assign has_government-procurement = true %}
+    {% capture post_month %}{{ post.date | date: "%m.%Y" }}{% endcapture %}
+    
+    {% if post_month != current_month %}
+      {% if inside_details %}
+        </ul>
+        </details>
+      {% endif %}
+      
+      {% assign m = post.date | date: "%m" %}
+      {% case m %}
+        {% when '01' %}{% assign month_name = 'Январь' %}
+        {% when '02' %}{% assign month_name = 'Февраль' %}
+        {% when '03' %}{% assign month_name = 'Март' %}
+        {% when '04' %}{% assign month_name = 'Апрель' %}
+        {% when '05' %}{% assign month_name = 'Май' %}
+        {% when '06' %}{% assign month_name = 'Июнь' %}
+        {% when '07' %}{% assign month_name = 'Июль' %}
+        {% when '08' %}{% assign month_name = 'Август' %}
+        {% when '09' %}{% assign month_name = 'Сентябрь' %}
+        {% when '10' %}{% assign month_name = 'Октябрь' %}
+        {% when '11' %}{% assign month_name = 'Ноябрь' %}
+        {% when '12' %}{% assign month_name = 'Декабрь' %}
+      {% endcase %}
+      
+      {% if post_month == real_current_month %}
+        {% assign open_attribute = "open" %}
+      {% else %}
+        {% assign open_attribute = "" %}
+      {% endif %}
+      
+<details {{ open_attribute }} style="margin-left: 15px; margin-top: 10px; cursor: pointer;">
+<summary style="font-weight: bold; color: #333333; margin-bottom: 5px;">📅 {{ month_name }} {{ post.date | date: "%Y" }} г.</summary>
+<ul style="list-style-type: disc; padding-left: 20px; margin-top: 5px;">
+      
+      {% assign current_month = post_month %}
+      {% assign inside_details = true %}
+    {% endif %}
+
+    <li style="margin-bottom: 5px;">
+      <strong>{{ post.date | date: "%d.%m.%Y" }}</strong> — <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+  {% endif %}
+{% endfor %}
+
+{% if inside_details %}
+  </ul>
+</details>
+{% endif %}
+
+{% if has_government-procurement == false %}
+* Пока нет записей в экономике.
+{% endif %}
+***
+
 
 ### Другие тематики 
 {% assign has_games = false %}
