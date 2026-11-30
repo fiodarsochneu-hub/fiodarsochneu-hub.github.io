@@ -8,7 +8,7 @@ title: Economy
   *  #### [Тринадцать лет спустя](docs/thirteen-years-later.html)
 * ## [Разделить чистые и грязные деньги](docs/separate-clean-money-from-dirty-money.html)
 
-* ## [КАК ОБУСТРОИТЬ ГОСУДАРСТВЕННЫЕ ЗАКУПКИ](docs/how-to-organize-public-procurement.html)
+* ## [КАК ОБУСТРОИТЬ ГОСУДАРСТВЕННЫЕ ЗАКУПКИ - 2012 год](docs/how-to-organize-public-procurement.html)
 
 ***
 
