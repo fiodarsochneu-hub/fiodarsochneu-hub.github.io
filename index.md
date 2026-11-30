@@ -100,7 +100,7 @@ title: Economy
 {% endif %}
 ***
 
-### Экономика Госзакупки Коррупция
+### Экономика 
 {% assign has_economy = false %}
 {% assign current_month = "" %}
 {% assign inside_details = false %}
