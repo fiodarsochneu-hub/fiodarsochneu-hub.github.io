@@ -179,9 +179,7 @@ title: Economy
       
       {% assign m = post.date | date: "%m" %}
       {% case m %}
-        {% when '01' %}{% assign month_name = 'Январь' %}
-        {% when '02' %}{% assign month_name = 'Февраль' %}
-        {% when '03' %}{% assign month_name = 'Март' %}
+      {% when '01' %}{% assign month_name = 'Январь' %} {% when '02' %}{% assign month_name = 'Февраль' %} {% when '03' %}{% assign month_name = 'Март' %}
         {% when '04' %}{% assign month_name = 'Апрель' %}
         {% when '05' %}{% assign month_name = 'Май' %}
         {% when '06' %}{% assign month_name = 'Июнь' %}
