@@ -130,7 +130,7 @@ title: Economy
 
 {% if total_econ > 2 %}
 <details style="margin-top: 15px; cursor: pointer;">
-  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи по: Экономика...</summary>
+  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи: Экономика...</summary>
   
   {% assign skip_count = 0 %}
   {% assign current_month = "" %}
