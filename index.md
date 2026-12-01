@@ -29,7 +29,7 @@ title: Economy
 
 {% assign total_general = 0 %}
 {% for post in site.posts %}
-  {% unless post.path contains "_posts/games/" or post.path contains "_posts/economy/" %}
+  {% unless post.path contains "_posts/government-procurement/" or post.path contains "_posts/economy/" %}
     {% assign total_general = total_general | plus: 1 %}
   {% endunless %}
 {% endfor %}
