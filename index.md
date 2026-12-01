@@ -19,7 +19,7 @@ title: Economy
 
 {% assign count = 0 %}
 {% for post in site.posts %}
-  {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" %}
+  {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" or post.path contains "_posts/government-procurement/" %}
 * **{{ post.date | date: "%d.%m.%Y" }}** — [{{ post.title }}]({{ post.url | relative_url }})
   {{ post.excerpt }}
     {% assign count = count | plus: 1 %}
