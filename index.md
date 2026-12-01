@@ -43,7 +43,7 @@ title: Economy
   {% assign inside_details = false %}
 
   {% for post in site.posts %}
-    {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" %}
+    {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/ or post.path contains "_posts/government-procurement/" %}
       {% assign skip_count = skip_count | plus: 1 %}
       
       {% if skip_count > 3 %}
