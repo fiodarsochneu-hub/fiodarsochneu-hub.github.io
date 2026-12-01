@@ -261,9 +261,8 @@ title: Economy
             {% assign open_attribute = "" %}
           {% endif %}
           
-          <details {{ open_attribute }} style="margin-left: 15px; margin-top: 10px; cursor: pointer;">
-Используйте код с осторожностью.
-📅 {{ month_name }} {{ post.date | date: "%Y" }} г.
+          <details {{ open_attribute }} style="margin-left: 15px; margin-top: 10px; cursor: pointer;"> 
+          📅 {{ month_name }} {{ post.date | date: "%Y" }} г.
 {% assign current_month = post_month %}
 {% assign inside_details = true %}
 {% endif %}• — {{ post.title }}
