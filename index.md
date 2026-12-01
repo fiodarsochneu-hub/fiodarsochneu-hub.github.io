@@ -220,7 +220,7 @@ title: Economy
 
 {% if total_gov > 2 %}
 <details style="margin-top: 15px; cursor: pointer;">
-  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи по: Госзакупки Коррупция...</summary>
+  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи: Госзакупки Коррупция...</summary>
   
   {% assign skip_count = 0 %}
   {% assign current_month = "" %}
@@ -310,7 +310,7 @@ title: Economy
 
 {% if total_other > 2 %}
 <details style="margin-top: 15px; cursor: pointer;">
-  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи по: Другие тематики...</summary>
+  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи: Другие тематики...</summary>
   
   {% assign skip_count = 0 %}
   {% assign current_month = "" %}
