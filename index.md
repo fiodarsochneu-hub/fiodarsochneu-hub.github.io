@@ -19,7 +19,7 @@ title: Economy
 
 {% assign count = 0 %}
 {% for post in site.posts %}
-  {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" or post.path contains "_posts/government-procurement/" %}
+  {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" or post.path contains "_posts/government-procurement/" or post.path contains "_posts/life-story/" %}
 * **{{ post.date | date: "%d.%m.%Y" }}** — [{{ post.title }}]({{ post.url | relative_url }})
   {{ post.excerpt }}
     {% assign count = count | plus: 1 %}
@@ -29,7 +29,8 @@ title: Economy
 
 {% assign total_general = 0 %}
 {% for post in site.posts %}
-  {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" or post.path contains "_posts/government-procurement/" %}
+  {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" or post.path contains "_posts/government-procurement/"
+  or post.path contains "_posts/life-story/" %}
     {% assign total_general = total_general | plus: 1 %}
   {% endunless %}
 {% endfor %}
@@ -47,7 +48,8 @@ title: Economy
   {% assign inside_details = false %}
 
   {% for post in site.posts %}
-    {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" or post.path contains "_posts/government-procurement/" %}
+    {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" or post.path contains "_posts/government-procurement/" 
+    or post.path contains "_posts/life-story/" %}
       {% assign skip_count = skip_count | plus: 1 %}
       
       {% if skip_count > 3 %}
@@ -377,7 +379,7 @@ title: Economy
 
 {% assign count_other = 0 %}
 {% for post in site.posts %}
-  {% if post.path contains "_posts/(life-story/" %}
+  {% if post.path contains "_posts/life-story/" %}
 * **{{ post.date | date: "%d.%m.%Y" }}** — [{{ post.title }}]({{ post.url | relative_url }})
   {{ post.excerpt }}
     {% assign count_other = count_other | plus: 1 %}
