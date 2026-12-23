@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Cистемные вопросы, на которые у бюрократии нет ответов
+tags: [госзакупки]
 ---
 <div style="background-color: rgba(68, 138, 255, 0.1); border-left: 4px solid #448aff; padding: 12px; border-radius: 4px;">
 ФС: Возвращаюсь к этой теме. Одна из целей блога, созданного с вашей (Jemini) помощью [https://fiodarsochneu-hub.github.io](https://fiodarsochneu-hub.github.io), раздел Госзакупки Коррупция. Вы его можете прочесть и что-то сказать?
