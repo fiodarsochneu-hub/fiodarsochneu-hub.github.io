@@ -4,12 +4,9 @@ title: Economy
 ---
 * ## [Зачем и почему?](docs/what-for-and-why.html)
 ***
-* ## [КАК НАМ ОБУСТРОИТЬ ЭКОНОМИКУ — ретро - 1999 год](docs/how-arrange-our-economy.html)
-* ### [КАК РАЗРУШИТЬ ЭКОНОМИКУ?](docs/how-to-destroy-an-economy.html)
-  *  #### [Тринадцать лет спустя](docs/thirteen-years-later.html)
-* ## [Разделить чистые и грязные деньги](docs/separate-clean-money-from-dirty-money.html)
-
 * ## [КАК ОБУСТРОИТЬ ГОСУДАРСТВЕННЫЕ ЗАКУПКИ - 2012 год](docs/how-to-organize-public-procurement.html)
+* ## [КАК НАМ ОБУСТРОИТЬ ЭКОНОМИКУ — 1999 год](docs/how-arrange-our-economy.html)
+
 
 {% include category_section.html title="Госзакупки Коррупция" folder="_posts/government-procurement/" empty_text="Пока нет записей в разделе «Госзакупки Коррупция»." %}
 
