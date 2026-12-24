@@ -11,5 +11,5 @@ permalink: /diary/
 
 ***
 
-### [facebook](https://facebook.com)         [youtube](https://youtube.com/@голодание-и-не-только)         
+### [facebook](https://facebook.com/profile.php?id=100087457504302)         [youtube](https://youtube.com/@голодание-и-не-только)         
 
