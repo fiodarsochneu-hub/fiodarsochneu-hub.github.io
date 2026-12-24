@@ -4,11 +4,10 @@
   
   {% if current_url contains 'diary' or current_url contains 'personal' or page.path contains '_posts/life-story/' %}
     {% assign is_personal = true %}
-  {% else %}
-    {% assign path_parts = page.path | split: "/" %}
-    {% if page.path contains '_posts/' and path_parts.size == 2 %}
+  {% elsif page.path contains '_posts/' %}
+    {% unless page.path contains '_posts/economy/' or page.path contains '_posts/government-procurement/' or page.path contains '_posts/history/' or page.path contains '_posts/other-topics/' %}
       {% assign is_personal = true %}
-    {% endif %}
+    {% endunless %}
   {% endif %}
 
   {% capture tag_names %}{% for tag in site.tags %}{{ tag[0] }}|{% endfor %}{% endcapture %}
@@ -21,11 +20,12 @@
         {% assign filtered_count = 0 %}
         {% for post in site.tags[tag_name] %}
           {% assign post_is_personal = false %}
-          {% assign p_parts = post.path | split: "/" %}
           {% if post.path contains '_posts/life-story/' %}
             {% assign post_is_personal = true %}
-          {% elsif p_parts.size == 2 %}
-            {% assign post_is_personal = true %}
+          {% else %}
+            {% unless post.path contains '_posts/economy/' or post.path contains '_posts/government-procurement/' or post.path contains '_posts/history/' or post.path contains '_posts/other-topics/' %}
+              {% assign post_is_personal = true %}
+            {% endunless %}
           {% endif %}
 
           {% if is_personal and post_is_personal %}
