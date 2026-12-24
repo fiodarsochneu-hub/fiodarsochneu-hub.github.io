@@ -464,5 +464,15 @@ title: Economy
 {% endif %}
 
 ***
+<div style="background: #f8f9fa; border-left: 4px solid #2879d0; padding: 15px 20px; margin: 20px 0; border-radius: 4px;">
+  <h3 style="margin-top: 0; margin-bottom: 8px;">📓 Личный блог и общие заметки</h3>
+  <p style="margin-bottom: 10px; color: #555;">
+    Повседневные размышления, заметки о сне, покере, разработке приложений и жизненные истории вынесены в отдельный раздел.
+  </p>
+  <a href="{{ '/diary/' | relative_url }}" style="font-weight: bold; color: #2879d0; text-decoration: none;">
+    Перейти в раздел «Личное и общие записи» →
+  </a>
+</div>
+
 
 ### Контакты: [facebook](https://facebook.com/profile.php?id=100087457504302)
