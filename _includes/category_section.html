@@ -1,5 +1,5 @@
 {% capture real_current_month %}{{ "now" | date: "%m.%Y" }}{% endcapture %}
-{% assign limit = include.limit | default: 2 %}
+{% assign limit = include.limit | default: 1 %}
 
 {% unless include.no_top_hr %}
 ***
