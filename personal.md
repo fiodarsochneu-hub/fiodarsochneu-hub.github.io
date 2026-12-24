@@ -5,7 +5,7 @@ permalink: /diary/
 ---
 [← Вернуться на главную (Экономика и Госзакупки)]({{ '/' | relative_url }})
 
-{% include category_section.html title="✍️ Новые записи в блоге (Общие)" only_root=true limit=3 empty_text="Пока нет общих записей." more_text="Показать более старые общие записи..." %}
+{% include category_section.html title="✍️ Новые записи в блоге (Общие)" only_root=true limit=2 empty_text="Пока нет общих записей." more_text="Показать более старые общие записи..." %}
 
 {% include category_section.html title="Жизненные истории" folder="_posts/life-story/" empty_text="Пока нет записей в разделе «Жизненные истории»." %}
 
