@@ -9,6 +9,8 @@ permalink: /diary/
 
 {% include category_section.html title="Жизненные истории" folder="_posts/life-story/" empty_text="Пока нет записей в разделе «Жизненные истории»." %}
 
+{% include category_section.html title="Лица и судьбы" folder="_posts/faces-and-destinies/" empty_text="Пока нет записей в разделе «Лица и судьбы»." %}
+
 ***
 
 ### [facebook](https://facebook.com/profile.php?id=100087457504302)         [youtube](https://youtube.com/@голодание-и-не-только)         
