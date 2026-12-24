@@ -1,13 +1,22 @@
 {% capture real_current_month %}{{ "now" | date: "%m.%Y" }}{% endcapture %}
 {% assign limit = include.limit | default: 2 %}
 
+{% unless include.no_top_hr %}
 ***
+{% endunless %}
 ### {{ include.title }}
 
 {% assign section_posts = "" | split: "" %}
 {% for post in site.posts %}
-  {% if post.path contains include.folder %}
-    {% assign section_posts = section_posts | push: post %}
+  {% if include.only_root %}
+    {% assign path_parts = post.path | split: "/" %}
+    {% if path_parts.size == 2 %}
+      {% assign section_posts = section_posts | push: post %}
+    {% endif %}
+  {% else %}
+    {% if post.path contains include.folder %}
+      {% assign section_posts = section_posts | push: post %}
+    {% endif %}
   {% endif %}
 {% endfor %}
 
@@ -21,7 +30,7 @@
 
   {% if section_posts.size > limit %}
 <details style="margin-top: 15px; cursor: pointer;">
-  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи: {{ include.title }}...</summary>
+  <summary style="font-weight: bold; color: #0066cc;">📂 {{ include.more_text | default: "Показать более старые записи: " | append: include.title | append: "..." }}</summary>
   
   {% assign current_month = "" %}
   {% assign inside_details = false %}
