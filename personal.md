@@ -13,7 +13,7 @@ permalink: /diary/
 
 {% include category_section.html title="Супруга" folder="_posts/spouse/" empty_text="Пока нет записей в разделе «Супруга»." %}
 
-{% include category_section.html title="Обо мне" folder="_posts/about-me/" empty_text="Пока нет записей в разделе «Обо мне»." %}
+{% include category_section.html title="О себе" folder="_posts/about-me/" empty_text="Пока нет записей в разделе «О себе»." %}
 
 ***
 
