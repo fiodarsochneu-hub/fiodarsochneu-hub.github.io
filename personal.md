@@ -11,6 +11,8 @@ permalink: /diary/
 
 {% include category_section.html title="Лица и судьбы" folder="_posts/faces-and-destinies/" empty_text="Пока нет записей в разделе «Лица и судьбы»." %}
 
+{% include category_section.html title="Супруга" folder="_posts/spouse/" empty_text="Пока нет записей в разделе «Супруга»." %}
+
 ***
 
 ### [facebook](https://facebook.com/profile.php?id=100087457504302)         [youtube](https://youtube.com/@голодание-и-не-только)         
