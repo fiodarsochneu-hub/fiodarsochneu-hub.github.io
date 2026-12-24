@@ -16,9 +16,94 @@ title: Economy
 {% capture real_current_month %}{{ "now" | date: "%m.%Y" }}{% endcapture %}
 
 ***
+### Госзакупки Коррупция
+{% assign count_gov = 0 %}
+{% for post in site.posts %}
+  {% if post.path contains "_posts/government-procurement/" %}
+* **{{ post.date | date: "%d.%m.%Y" }}** — [{{ post.title }}]({{ post.url | relative_url }})
+  {{ post.excerpt }}
+    {% assign count_gov = count_gov | plus: 1 %}
+    {% if count_gov == 2 %}{% break %}{% endif %}
+  {% endif %}
+{% endfor %}
 
+{% assign total_gov = 0 %}
+{% for post in site.posts %}
+  {% if post.path contains "_posts/government-procurement/" %}
+    {% assign total_gov = total_gov | plus: 1 %}
+  {% endif %}
+{% endfor %}
+
+{% if total_gov == 0 %}
+* Пока нет записей в разделе «Госзакупки Коррупция».
+{% endif %}
+
+{% if total_gov > 2 %}
+<details style="margin-top: 15px; cursor: pointer;">
+  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи: Госзакупки Коррупция...</summary>
+  
+  {% assign skip_count = 0 %}
+  {% assign current_month = "" %}
+  {% assign inside_details = false %}
+
+  {% for post in site.posts %}
+    {% if post.path contains "_posts/government-procurement/" %}
+      {% assign skip_count = skip_count | plus: 1 %}
+      
+      {% if skip_count > 2 %}
+        {% capture post_month %}{{ post.date | date: "%m.%Y" }}{% endcapture %}
+        
+        {% if post_month != current_month %}
+          {% if inside_details %}
+            </ul>
+            </details>
+          {% endif %}
+          
+          {% assign m = post.date | date: "%m" %}
+          {% case m %}
+            {% when '01' %}{% assign month_name = 'Январь' %}
+            {% when '02' %}{% assign month_name = 'Февраль' %}
+            {% when '03' %}{% assign month_name = 'Март' %}
+            {% when '04' %}{% assign month_name = 'Апрель' %}
+            {% when '05' %}{% assign month_name = 'Май' %}
+            {% when '06' %}{% assign month_name = 'Июнь' %}
+            {% when '07' %}{% assign month_name = 'Июль' %}
+            {% when '08' %}{% assign month_name = 'Август' %}
+            {% when '09' %}{% assign month_name = 'Сентябрь' %}
+            {% when '10' %}{% assign month_name = 'Октябрь' %}
+            {% when '11' %}{% assign month_name = 'Ноябрь' %}
+            {% when '12' %}{% assign month_name = 'Декабрь' %}
+          {% endcase %}
+          
+          {% if post_month == real_current_month %}
+            {% assign open_attribute = "open" %}
+          {% else %}
+            {% assign open_attribute = "" %}
+          {% endif %}
+          
+          <details {{ open_attribute }} style="margin-left: 15px; margin-top: 10px; cursor: pointer;">
+            <summary style="font-weight: bold; color: #333333; margin-bottom: 5px;">📅 {{ month_name }} {{ post.date | date: "%Y" }} г.</summary>
+            <ul style="list-style-type: disc; padding-left: 20px; margin-top: 5px;">
+          
+          {% assign current_month = post_month %}
+          {% assign inside_details = true %}
+        {% endif %}
+
+        <li style="margin-bottom: 5px;">
+          <strong>{{ post.date | date: "%d.%m.%Y" }}</strong> — <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </li>
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+
+  {% if inside_details %}
+    </ul>
+    </details>
+  {% endif %}
+</details>
+{% endif %}
+***
 ### Экономика
-
 {% assign count_econ = 0 %}
 {% for post in site.posts %}
   {% if post.path contains "_posts/economy/" %}
@@ -107,98 +192,7 @@ title: Economy
 
 ***
 
-### Госзакупки Коррупция
-
-{% assign count_gov = 0 %}
-{% for post in site.posts %}
-  {% if post.path contains "_posts/government-procurement/" %}
-* **{{ post.date | date: "%d.%m.%Y" }}** — [{{ post.title }}]({{ post.url | relative_url }})
-  {{ post.excerpt }}
-    {% assign count_gov = count_gov | plus: 1 %}
-    {% if count_gov == 2 %}{% break %}{% endif %}
-  {% endif %}
-{% endfor %}
-
-{% assign total_gov = 0 %}
-{% for post in site.posts %}
-  {% if post.path contains "_posts/government-procurement/" %}
-    {% assign total_gov = total_gov | plus: 1 %}
-  {% endif %}
-{% endfor %}
-
-{% if total_gov == 0 %}
-* Пока нет записей в разделе «Госзакупки Коррупция».
-{% endif %}
-
-{% if total_gov > 2 %}
-<details style="margin-top: 15px; cursor: pointer;">
-  <summary style="font-weight: bold; color: #0066cc;">📂 Показать более старые записи: Госзакупки Коррупция...</summary>
-  
-  {% assign skip_count = 0 %}
-  {% assign current_month = "" %}
-  {% assign inside_details = false %}
-
-  {% for post in site.posts %}
-    {% if post.path contains "_posts/government-procurement/" %}
-      {% assign skip_count = skip_count | plus: 1 %}
-      
-      {% if skip_count > 2 %}
-        {% capture post_month %}{{ post.date | date: "%m.%Y" }}{% endcapture %}
-        
-        {% if post_month != current_month %}
-          {% if inside_details %}
-            </ul>
-            </details>
-          {% endif %}
-          
-          {% assign m = post.date | date: "%m" %}
-          {% case m %}
-            {% when '01' %}{% assign month_name = 'Январь' %}
-            {% when '02' %}{% assign month_name = 'Февраль' %}
-            {% when '03' %}{% assign month_name = 'Март' %}
-            {% when '04' %}{% assign month_name = 'Апрель' %}
-            {% when '05' %}{% assign month_name = 'Май' %}
-            {% when '06' %}{% assign month_name = 'Июнь' %}
-            {% when '07' %}{% assign month_name = 'Июль' %}
-            {% when '08' %}{% assign month_name = 'Август' %}
-            {% when '09' %}{% assign month_name = 'Сентябрь' %}
-            {% when '10' %}{% assign month_name = 'Октябрь' %}
-            {% when '11' %}{% assign month_name = 'Ноябрь' %}
-            {% when '12' %}{% assign month_name = 'Декабрь' %}
-          {% endcase %}
-          
-          {% if post_month == real_current_month %}
-            {% assign open_attribute = "open" %}
-          {% else %}
-            {% assign open_attribute = "" %}
-          {% endif %}
-          
-          <details {{ open_attribute }} style="margin-left: 15px; margin-top: 10px; cursor: pointer;">
-            <summary style="font-weight: bold; color: #333333; margin-bottom: 5px;">📅 {{ month_name }} {{ post.date | date: "%Y" }} г.</summary>
-            <ul style="list-style-type: disc; padding-left: 20px; margin-top: 5px;">
-          
-          {% assign current_month = post_month %}
-          {% assign inside_details = true %}
-        {% endif %}
-
-        <li style="margin-bottom: 5px;">
-          <strong>{{ post.date | date: "%d.%m.%Y" }}</strong> — <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-        </li>
-      {% endif %}
-    {% endif %}
-  {% endfor %}
-
-  {% if inside_details %}
-    </ul>
-    </details>
-  {% endif %}
-</details>
-{% endif %}
-
-***
-
 ### Другие тематики
-
 {% assign count_other = 0 %}
 {% for post in site.posts %}
   {% if post.path contains "_posts/other-topics/" %}
