@@ -9,7 +9,11 @@
 {% assign section_posts = "" | split: "" %}
 {% for post in site.posts %}
   {% if include.only_root %}
-    {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/" or post.path contains "_posts/government-procurement/" or post.path contains "_posts/history/" or post.path contains "_posts/life-story/" %}
+    {% unless post.path contains "_posts/other-topics/" or post.path contains "_posts/economy/"
+    or post.path contains "_posts/government-procurement/" 
+    or post.path contains "_posts/history/" 
+    or post.path contains "_posts/life-story/" 
+    %}
       {% assign section_posts = section_posts | push: post %}
     {% endunless %}
   {% else %}
