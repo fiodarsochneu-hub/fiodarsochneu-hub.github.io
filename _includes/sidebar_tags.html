@@ -1,6 +1,8 @@
 {% if site.tags.size > 0 %}
   {% assign is_personal = false %}
-  {% if page.url contains '/diary/' or page.url contains '/personal/' or page.path contains '_posts/life-story/' %}
+  {% assign current_url = page.url | downcase %}
+  
+  {% if current_url contains 'diary' or current_url contains 'personal' or page.path contains '_posts/life-story/' %}
     {% assign is_personal = true %}
   {% else %}
     {% assign path_parts = page.path | split: "/" %}
@@ -35,7 +37,9 @@
 
         {% if filtered_count > 0 %}
           {% assign tag_slug = tag_name | url_encode %}
-          <a href="{{ '/tags/#' | append: tag_slug | relative_url }}">{{ tag_name }} ({{ filtered_count }})</a>
+          <a href="{{ '/tags/#' | append: tag_slug | relative_url }}" style="display: inline-block; background: #e9ecef; color: #333; padding: 4px 10px; margin: 3px 2px; border-radius: 15px; font-size: 13px; text-decoration: none; border: 1px solid #ced4da;">
+            {{ tag_name }} ({{ filtered_count }})
+          </a>
         {% endif %}
       {% endif %}
     {% endfor %}
@@ -43,7 +47,11 @@
 
   {% assign trimmed_html = filtered_tags_html | strip %}
   {% if trimmed_html != '' %}
-    <h3>🏷 Метки</h3>
-    {{ trimmed_html }}
+    <div style="margin-bottom: 20px;">
+      <h3 style="margin-bottom: 10px;">🏷 Метки</h3>
+      <div style="line-height: 1.6;">
+        {{ trimmed_html }}
+      </div>
+    </div>
   {% endif %}
 {% endif %}
