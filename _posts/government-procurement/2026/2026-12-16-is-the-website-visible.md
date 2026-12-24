@@ -1,6 +1,7 @@
 ---
 layout: default
 title: ChatGPT ч1 Виден ли сайт
+tags: [госзакупки]
 ---
 _На сайте_ [_https://fiodarsochneu-hub.github.io/_](https://fiodarsochneu-hub.github.io/) _разместил раздел: Госзакупки Коррупция. Стал его наполнять постепенно старыми публикациями._
 
