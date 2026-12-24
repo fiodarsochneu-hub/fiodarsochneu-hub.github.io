@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Как работает антикоррупционный комплаенс
+tags: [госзакупки]
 ---
 <div style="background-color: rgba(68, 138, 255, 0.1); border-left: 4px solid #448aff; padding: 12px; border-radius: 4px;">
   <strong>Вопрос:</strong> Как работает антикоррупционный комплаенс и проверка цен при госзакупках в Беларуси сегодня
