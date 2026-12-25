@@ -3,7 +3,7 @@ layout: default
 title: Личный дневник и общие записи
 permalink: /diary/
 ---
-[← Вернуться на главную (Экономика и Госзакупки)]({{ '/' | relative_url }})
+[← Вернуться на главную (Госзакупки и Экономика)]({{ '/' | relative_url }})
 
 {% include category_section.html title="✍️ Новые записи в блоге (Общие)" only_root=true limit=1 empty_text="Пока нет общих записей." more_text="Показать более старые общие записи..." %}
 
