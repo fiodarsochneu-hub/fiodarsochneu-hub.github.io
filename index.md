@@ -14,7 +14,7 @@ title: Economy
 
 {% include category_section.html title="История" folder="_posts/history/" empty_text="Пока нет записей в разделе «История»." %}
 
-{% include category_section.html title="Другие тематики" folder="_posts/other-topics/" empty_text="Пока нет записей в других тематиках." %}
+{% include category_section.html title="Электронный выбор" folder="_posts/electronic-choice/" empty_text="Пока нет записей в Электронном выборе." %}
 
 ***
 <div style="background: #f8f9fa; border-left: 4px solid #2879d0; padding: 15px 20px; margin: 20px 0; border-radius: 4px;">
