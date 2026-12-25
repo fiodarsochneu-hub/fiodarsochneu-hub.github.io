@@ -1,9 +1,10 @@
 ---
 layout: default
-title: Личный дневник и общие записи
+title: Другие темы База знаний
 permalink: /other-topics/
 ---
 [← Вернуться на главную (Экономика и Госзакупки)]({{ '/' | relative_url }})
 
 {% include category_section.html title="ЗОЖ" folder="_posts/healthy-lifestyle/" empty_text="Пока нет записей в разделе «ЗОЖ»." %}
 {% include category_section.html title="Искуственный интеллект" folder="_posts/artificial-intelligence/" empty_text="Пока нет записей в разделе «Искуственный интеллект»." %}
+{% include category_section.html title="Функционирование мозга" folder="_posts/brain-function/" empty_text="Пока нет записей в разделе «Функционирование мозга»." %}
